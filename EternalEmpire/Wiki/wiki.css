@@ -1,0 +1,203 @@
+/* wiki : menu, mise en page et pages d'articles. À charger après ../style.css */
+
+
+/* menu du wiki : barre claire qui reste en haut de la page */
+
+body.wiki header {
+  position: sticky;
+  padding: 14px 5vw;
+  background: var(--beige);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.wiki-titre {
+  font-family: 'Fraunces', serif;
+  font-size: 1.3rem;
+  color: var(--vert);
+  text-decoration: none;
+}
+
+body.wiki nav ul {
+  gap: 0.5rem;
+}
+
+body.wiki nav a {
+  padding: 6px 14px;
+  border-radius: 4px;
+  color: var(--vert);
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 1rem;
+}
+
+body.wiki nav a::after {
+  content: none;
+}
+
+body.wiki nav a:hover {
+  background: var(--creme);
+}
+
+
+/* mise en page : le texte prend toute la place, le cadre reste collé à droite */
+
+.page.wiki-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 3rem 5vw 5rem;
+}
+
+/* page d'accueil du wiki : une seule colonne */
+.page.wiki-accueil {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.wiki-chemin {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--gris);
+}
+
+.wiki-chemin a {
+  color: var(--gris);
+}
+
+.wiki-content h1 {
+  margin-bottom: 1.6rem;
+}
+
+.wiki-content h2, .wiki-panel h2 {
+  font-family: 'Work Sans', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.6rem;
+}
+
+.wiki-content h2 {
+  margin-top: 2.4rem;
+}
+
+.wiki-content h1 + h2 {
+  margin-top: 0;
+}
+
+.wiki-content p, .wiki-content li {
+  line-height: 1.7;
+  color: var(--texte);
+}
+
+.wiki-content p + p {
+  margin-top: 1.2rem;
+}
+
+.wiki-liste {
+  list-style-position: inside;
+}
+
+.wiki-vide {
+  list-style: none;
+  color: var(--gris);
+  font-style: italic;
+}
+
+/* cartes de la page d'accueil (une par ère) */
+
+.wiki-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.page .wiki-carte {
+  display: block;
+  padding: 1.5rem;
+  background: var(--beige);
+  border-top: 3px solid var(--dore);
+  color: var(--texte);
+  text-decoration: none;
+}
+
+.page .wiki-carte:hover {
+  color: var(--texte);
+  border-top-color: var(--vert);
+}
+
+.wiki-carte h3 {
+  margin-bottom: 0.5rem;
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: var(--vert);
+}
+
+
+/* cadre à droite */
+
+.wiki-panel {
+  position: sticky;
+  top: 5.5rem;
+  padding: 1.5rem;
+  background: var(--beige);
+}
+
+.wiki-panel h2 {
+  margin-bottom: 0.8rem;
+}
+
+.wiki-panel p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--texte);
+}
+
+.wiki-panel p + p {
+  margin-top: 0.7rem;
+}
+
+.wiki-image {
+  aspect-ratio: 1;
+  margin-bottom: 1.2rem;
+  background: var(--noir);
+}
+
+.wiki-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* petits écrans */
+
+@media (max-width: 900px) {
+  .page.wiki-page {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 2rem;
+  }
+
+  .wiki-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 720px) {
+  body.wiki header {
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+
+  body.wiki .nav-toggle span {
+    background: var(--vert);
+  }
+
+  body.wiki #navList {
+    background: var(--beige);
+    border-left: 1px solid var(--bordure);
+  }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ETERNAL EMPIRE - Avis sur le site</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header id="site-header" class="scrolled">
+  <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav>
+    <ul id="navList">
+      <li class="nav-logo"><a href="../../"><img src="../logo-placeholder.svg" alt="Accueil Imperion Studios"></a></li>
+      <li><a href="../">Eternal Empire</a></li>
+      <li><a href="../Wiki/">Wiki</a></li>
+      <li><a href="../Devlog/">Devlog</a></li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-expanded="false">Formulaire</button>
+        <ul class="nav-submenu">
+          <li><a href="Prototype.html">Avis sur le prototype</a></li>
+          <li><a href="Site.html" aria-current="page">Avis sur le site</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page">
+  <h1>Ton avis sur le site</h1>
+  <p class="intro-form">10 phrases, note chacune de 1 (pas du tout d'accord) à 5 (tout à fait d'accord). Réponds sans trop réfléchir, ça prend 2 minutes.</p>
+
+  <p id="formStatus" class="form-status" hidden></p>
+
+  <form class="formulaire" action="envoyer-sus.php" method="POST">
+    <input type="text" name="piege" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <section class="form-section">
+      <h2><span class="step">1</span> Le site</h2>
+
+      <fieldset class="field">
+        <legend>1. Je voudrais utiliser ce site fréquemment.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q1" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q1" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q1" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q1" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q1" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>2. Ce site est inutilement complexe.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q2" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q2" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q2" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q2" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q2" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>3. Ce site est facile à utiliser.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q3" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q3" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q3" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q3" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q3" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>4. J'aurais besoin de l'aide d'une personne expérimentée pour pouvoir utiliser ce site.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q4" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q4" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q4" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q4" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q4" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>5. Les différentes fonctionnalités de ce site sont bien intégrées.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q5" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q5" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q5" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q5" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q5" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>6. Il y a trop d'incohérences dans ce site.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q6" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q6" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q6" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q6" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q6" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>7. La plupart des gens apprendraient à utiliser ce site très rapidement.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q7" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q7" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q7" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q7" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q7" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>8. Ce site est très lourd à utiliser.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q8" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q8" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q8" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q8" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q8" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>9. Je me suis senti(e) très en confiance en utilisant ce site.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q9" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q9" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q9" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q9" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q9" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>10. J'ai eu besoin d'apprendre beaucoup de choses avant de pouvoir utiliser ce site.</legend>
+        <div class="choices sus">
+          <label class="choice"><input type="radio" name="q10" value="1" required><span>1</span></label>
+          <label class="choice"><input type="radio" name="q10" value="2"><span>2</span></label>
+          <label class="choice"><input type="radio" name="q10" value="3"><span>3</span></label>
+          <label class="choice"><input type="radio" name="q10" value="4"><span>4</span></label>
+          <label class="choice"><input type="radio" name="q10" value="5"><span>5</span></label>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="form-section">
+      <h2><span class="step">2</span> Toi</h2>
+
+      <div class="field">
+        <label for="pseudo">Pseudo <abbr title="obligatoire">*</abbr></label>
+        <input type="text" id="pseudo" name="pseudo" required maxlength="40">
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox" name="consentement" required>
+        <span>J'accepte que mes réponses servent à améliorer le site (<a href="../../Confidentialite.html">confidentialité</a>). <abbr title="obligatoire">*</abbr></span>
+      </label>
+      <p class="mention-rgpd">Responsable : Imperion Studios. Tes réponses servent uniquement à améliorer le site, ne sont transmises à personne et sont supprimées au bout de 12 mois. Pour les consulter, les corriger ou les faire supprimer : <a href="mailto:support@imperionstudios.fr">support@imperionstudios.fr</a>. Détails dans la <a href="../../Confidentialite.html">politique de confidentialité</a>.</p>
+    </section>
+
+    <button type="submit" class="btn-submit">Envoyer</button>
+  </form>
+</main>
+
+<footer>
+  <div class="bas-page">© 2026 Imperion Studios | <a href="../../Mentions.html">Mentions légales</a> | <a href="../../Confidentialite.html">Confidentialité</a> | <a href="../../Cookies.html">Cookies</a> | <a href="../../Conditions.html">Conditions d'utilisation</a> | <a href="../../Contact.html">Contact</a></div>
+</footer>
+
+<script src="../main.js"></script>
+
+</body>
+</html>

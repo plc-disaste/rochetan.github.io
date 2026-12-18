@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ETERNAL EMPIRE - Avis prototype</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header id="site-header" class="scrolled">
+  <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav>
+    <ul id="navList">
+      <li class="nav-logo"><a href="../../"><img src="../logo-placeholder.svg" alt="Accueil Imperion Studios"></a></li>
+      <li><a href="../">Eternal Empire</a></li>
+      <li><a href="../Wiki/">Wiki</a></li>
+      <li><a href="../Devlog/">Devlog</a></li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-expanded="false">Formulaire</button>
+        <ul class="nav-submenu">
+          <li><a href="Prototype.html" aria-current="page">Avis sur le prototype</a></li>
+          <li><a href="Site.html">Avis sur le site</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page">
+  <h1>Ton avis sur le prototype</h1>
+  <p class="intro-form">Tu as testé le proto ? Dis-nous ce que t'en as pensé, ça prend 5 minutes.</p>
+
+  <p id="formStatus" class="form-status" hidden></p>
+
+  <form class="formulaire" action="envoyer.php" method="POST">
+    <input type="text" name="piege" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <section class="form-section">
+      <h2><span class="step">1</span> Ressenti</h2>
+
+      <fieldset class="field">
+        <legend>Tu as eu envie de continuer à jouer ? <abbr title="obligatoire">*</abbr></legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="envie_continuer" value="oui" required><span>OUI</span></label>
+          <label class="choice"><input type="radio" name="envie_continuer" value="non"><span>NON</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>La difficulté : <abbr title="obligatoire">*</abbr></legend>
+        <div class="choices scale">
+          <label class="choice"><input type="radio" name="difficulte" value="inexistant" required><span>INEXISTANTE</span></label>
+          <label class="choice"><input type="radio" name="difficulte" value="facile"><span>FACILE</span></label>
+          <label class="choice"><input type="radio" name="difficulte" value="normal"><span>NORMALE</span></label>
+          <label class="choice"><input type="radio" name="difficulte" value="difficile"><span>DIFFICILE</span></label>
+          <label class="choice"><input type="radio" name="difficulte" value="impossible"><span>IMPOSSIBLE</span></label>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="form-section">
+      <h2><span class="step">2</span> Le jeu</h2>
+
+      <div class="field">
+        <label for="mecanique">Ta mécanique préférée, et pourquoi ? <abbr title="obligatoire">*</abbr></label>
+        <textarea id="mecanique" name="mecanique_preferee" rows="4" required minlength="10" maxlength="1000"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="blocage">Un moment où tu as été bloqué ou perdu ? <span class="optional">(facultatif)</span></label>
+        <textarea id="blocage" name="moment_bloque" rows="4" maxlength="1000"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="bug">Un bug ? Explique ce que tu faisais quand c'est arrivé. <span class="optional">(facultatif)</span></label>
+        <textarea id="bug" name="bug" rows="4" maxlength="1000"></textarea>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2><span class="step">3</span> Toi</h2>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="pseudo">Pseudo <abbr title="obligatoire">*</abbr></label>
+          <input type="text" id="pseudo" name="pseudo" required maxlength="40">
+        </div>
+        <div class="field">
+          <label for="email">E-mail <span class="optional">(si tu veux qu'on te recontacte)</span></label>
+          <input type="email" id="email" name="email">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">Autre chose à dire ? <span class="optional">(facultatif)</span></label>
+        <textarea id="message" name="message" rows="4" maxlength="1000"></textarea>
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox" name="consentement" required>
+        <span>J'accepte que mes réponses servent à améliorer le jeu (<a href="../../Confidentialite.html">confidentialité</a>). <abbr title="obligatoire">*</abbr></span>
+      </label>
+      <p class="mention-rgpd">Responsable : Imperion Studios. Tes réponses servent uniquement à améliorer le jeu, ne sont transmises à personne et sont supprimées au bout de 12 mois. Pour les consulter, les corriger ou les faire supprimer : <a href="mailto:support@imperionstudios.fr">support@imperionstudios.fr</a>. Détails dans la <a href="../../Confidentialite.html">politique de confidentialité</a>.</p>
+    </section>
+
+    <button type="submit" class="btn-submit">Envoyer</button>
+  </form>
+</main>
+
+<footer>
+  <div class="bas-page">© 2026 Imperion Studios | <a href="../../Mentions.html">Mentions légales</a> | <a href="../../Confidentialite.html">Confidentialité</a> | <a href="../../Cookies.html">Cookies</a> | <a href="../../Conditions.html">Conditions d'utilisation</a> | <a href="../../Contact.html">Contact</a></div>
+</footer>
+
+<script src="../main.js"></script>
+
+</body>
+</html>
